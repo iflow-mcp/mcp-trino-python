@@ -1,5 +1,5 @@
-[project]
-name = "mcp-trino-python"
+ [project]
+name = "iflow-mcp_mcp-trino-python"
 version = "0.6.0"
 description = "A Model Context Protocol (MCP) connector for Trino, enabling seamless integration between MCP-compliant services and Trino query engine"
 readme = "README.md"
@@ -21,6 +21,9 @@ classifiers = [
     "Intended Audience :: Developers",
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
+
+[project.scripts]
+mcp-trino-python = "src.server:mcp"
 
 [tool.black]
 target-version = ["py312"]
